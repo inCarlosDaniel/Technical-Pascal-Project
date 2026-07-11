@@ -1,5 +1,5 @@
 # Technical-Pascal-Project
-# 📚 Atividades de Lógica de Programação em Pascal
+# Atividades de Lógica de Programação em Pascal
 
 [![GitHub stars](https://img.shields.io/github/stars/seu-usuario/Technical-Pascal-Project?style=social)](https://github.com/seu-usuario/Technical-Pascal-Project)
 [![GitHub forks](https://img.shields.io/github/forks/seu-usuario/Technical-Pascal-Project?style=social)](https://github.com/seu-usuario/Technical-Pascal-Project)
@@ -11,7 +11,7 @@ Bem-vindo ao repositório de atividades práticas do curso de **Lógica de Progr
 
 ---
 
-## 💻 Linguagens Utilizadas
+## Linguagens Utilizadas
 
 <div align="center">
   <img src="https://img.shields.io/badge/Pascal-004289?style=for-the-badge&logo=pascal&logoColor=white" alt="Pascal"/>
@@ -19,33 +19,32 @@ Bem-vindo ao repositório de atividades práticas do curso de **Lógica de Progr
 
 ---
 
-## 📂 Estrutura do Repositório
+## Estrutura do Repositório
 
 ```text
-📁 Exercises/
-   ├── 📄 Pascal exercises and classic logic routines
+ Exercises/
+   ├──  Pascal exercises and classic logic routines
 ```
 
 ---
 
-## 🎯 Objetivo
+## Objetivo
 
 Organizar materiais de aula para facilitar o estudo, a revisão e o acompanhamento do progresso em Pascal. Os arquivos reúnem exemplos práticos que demonstram conceitos fundamentais da linguagem.
 
 ---
 
-## 📈 Progresso
+## Progresso
 
 <div align="center">
   <img src="https://img.shields.io/badge/Status-Em%20Desenvolvimento-brightgreen" alt="Status"/>
   <img src="https://img.shields.io/badge/Atualizações-Contínuas-blue" alt="Updates"/>
 
-
-📌 Este repositório é atualizado constantemente conforme novas atividades são desenvolvidas em aula.
+ Este repositório é atualizado constantemente conforme novas atividades são desenvolvidas em aula.
 
 ---
 
-## 🚀 Como Usar
+## Como Usar
 
 1. **Clone o repositório**: `git clone https://github.com/seu-usuario/Technical-Pascal-Project.git`
 2. **Navegue pela pasta**: escolha o exercício desejado.
@@ -54,7 +53,7 @@ Organizar materiais de aula para facilitar o estudo, a revisão e o acompanhamen
 
 ---
 
-## 🤝 Contribuições
+## Contribuições
 
 Contribuições são bem-vindas. Sinta-se à vontade para abrir issues ou pull requests.
 
